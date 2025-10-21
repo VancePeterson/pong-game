@@ -1,0 +1,14 @@
+[project]
+name = "pong-game"
+version = "1.0.0"
+description = "A complete Pong game with AI opponent, sound effects, and polished gameplay"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "pygame>=2.5.0",
+]
+
+[project.optional-dependencies]
+audio = [
+    "numpy>=1.20.0",
+]
